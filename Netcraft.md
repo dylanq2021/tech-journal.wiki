@@ -1,0 +1,1 @@
+[Netcraft.com](https://www.netcraft.com/) provides useful information on what an individual site is running in the background
