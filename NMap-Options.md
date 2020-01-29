@@ -1,3 +1,5 @@
+### Initial discovery: Nmap -Pn 192.168.4.240/28
+***
 * _-iL_ - scans a list of targets from a text file
 ***
 * _-sV_ - **Service detection** - detects what services are running on specific ports
