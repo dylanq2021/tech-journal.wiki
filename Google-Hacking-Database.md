@@ -1,0 +1,1 @@
+[Google Hacking Database](https://www.exploit-db.com/google-hacking-database) is an index of search queries used to assist in finding public information about people and organizations.
