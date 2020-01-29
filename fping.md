@@ -1,0 +1,1 @@
+[fping](https://fping.org/) is a ping sweep tool that uses ICMP to search for live hosts across networks. The good thing about fping is that it can be effective in scanning a large network of hosts. The downside to this tool is many ISP's and Firewalls block ICMP and the tool itself is very noisy because of all the network traffic it causes.
