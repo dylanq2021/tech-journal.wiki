@@ -1,2 +1,2 @@
-[[Configuration]]
-[[Issues & Resolutions]]
+* [[Configuration]]
+* [[Issues & Resolutions]]
